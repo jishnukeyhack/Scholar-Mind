@@ -1,0 +1,7 @@
+{
+  "name": "ScholarMind: Scientific Reasoning Engine",
+  "description": "A Google Scholar-inspired research assistant that analyzes PDF papers to generate recursive experimental protocols and simulations using Gemini 3.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
